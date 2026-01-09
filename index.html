@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel do Auxiliar de Tráfego</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🚦 Painel do Auxiliar de Tráfego</h2>
+
+<h3>👷 Cadastrar Motorista</h3>
+<input id="motoristaNome" placeholder="Nome do motorista">
+<input id="motoristaSetor" placeholder="Setor">
+<button onclick="cadastrarMotorista()">Salvar</button>
+
+<ul id="listaMotoristas"></ul>
+
+<h3>📱 Cadastrar Celular</h3>
+<input id="celularPatrimonio" placeholder="Nº do patrimônio">
+<button onclick="cadastrarCelular()">Salvar</button>
+
+<ul id="listaCelulares"></ul>
+
+<h3>📤 Entregar Celular</h3>
+<select id="selectMotorista"></select>
+<select id="selectCelular"></select>
+<button onclick="entregarCelular()">ENTREGAR</button>
+
+<h3>🚦 Monitoramento</h3>
+<ul id="listaEntregas"></ul>
+
+<button onclick="window.print()">🖨️ Imprimir relatório do dia</button>
+
+<script src="app.js"></script>
+</body>
+</html>
